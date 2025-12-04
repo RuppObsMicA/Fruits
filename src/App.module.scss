@@ -1,0 +1,60 @@
+@import './styles/Global';
+
+html {
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    font-family: 'Playfair Display SC';
+    letter-spacing: 0.075em;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-style: normal;
+    margin: 0 auto;
+    background-color: #fff5ee;
+    background-size: contain;
+    background-position: center center;
+    max-width: 1730px;
+    min-width: 320px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0.67em 0;
+}
+
+a {
+    background-color: transparent;
+    text-decoration: none;
+    color: black;
+
+    &:hover {
+        color: black;
+    }
+}
+
+img {
+    border-style: none;
+}
+
+@mixin flexCenter() {
+    display: flex;
+    flex-direction: column;
+}
+
+.sectionOuter {
+    background-color: $mainBgColor;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: hidden;
+}
+
+.sectionInner {
+    width: 90%;
+    margin: 0 auto;
+
+    @include md {
+        width: 85%;
+    }
+}
